@@ -1,0 +1,10 @@
+{
+  "bilibili_261095": {
+    "platform": "bilibili",
+    "room_id": "261095",
+    "url": "https://live.bilibili.com/261095",
+    "name": "bilibili_261095",
+    "quality": "best",
+    "auto_record": true
+  }
+}
